@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.kboss1421.rimrush",
+        "sha256_cert_fingerprints": ["09:9E:FF:28:A6:DC:F2:05:51:14:08:B3:B0:CF:A4:9C:81:D5:0E:33:F7:4A:AC:39:E0:D7:77:1E:80:B1:D4:CE"]
+      }
+    }]
